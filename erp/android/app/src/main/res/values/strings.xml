@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FARMACARE</string>
+    <string name="title_activity_main">FARMACARE</string>
+    <string name="package_name">com.farmacare.app</string>
+    <string name="custom_url_scheme">com.farmacare.app</string>
+</resources>

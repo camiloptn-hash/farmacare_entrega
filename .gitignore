@@ -1,0 +1,37 @@
+node_modules/
+vendor/
+.env
+.env.*
+*.log
+
+# Archivos privados de la base de datos
+database/mydb.sql
+
+# Archivos generados por React
+erp/dist/
+
+# Archivos locales de Android
+erp/android/local.properties
+erp/android/.gradle/
+erp/android/**/build/
+
+# Credenciales y firmas privadas
+*.jks
+*.keystore
+
+
+# Configuración local de conexión a MySQL
+backend/config/database.php
+
+database/database.php
+
+# Instaladores y respaldos locales
+*.apk
+*.respaldo
+*.respaldo_*
+*respaldo*.js
+respaldo_login_*/
+
+# Base de datos local
+database/mydb.sql
+database/database.php

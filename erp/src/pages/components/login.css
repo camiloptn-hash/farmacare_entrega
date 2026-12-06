@@ -1,0 +1,127 @@
+
+.login-pagina {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #e5f5ff, #e8f8ed, #ffffff);
+}
+
+.login-tarjeta {
+  width: 100%;
+  max-width: 410px;
+  padding: 36px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(26, 70, 85, 0.12);
+  box-sizing: border-box;
+}
+
+.login-logo {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  border-radius: 18px;
+  background: #dff4e8;
+  color: #167b56;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.login-tarjeta h1 {
+  margin: 8px 0;
+  text-align: center;
+  color: #176b57;
+  font-size: 28px;
+}
+
+.login-subtitulo {
+  margin-bottom: 26px;
+  color: #6b7b85;
+  text-align: center;
+}
+
+.login-tarjeta form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login-tarjeta label {
+  margin-top: 8px;
+  color: #344b56;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-tarjeta input,
+.login-tarjeta select {
+  width: 100%;
+  min-height: 46px;
+  padding: 12px;
+  border: 1px solid #d4e0e5;
+  border-radius: 9px;
+  box-sizing: border-box;
+  background: #fff;
+  color: #243943;
+  font: inherit;
+}
+
+.login-tarjeta input:focus,
+.login-tarjeta select:focus {
+  outline: 2px solid #9ddbc3;
+  border-color: #269a70;
+}
+
+.login-tarjeta button {
+  min-height: 46px;
+  margin-top: 14px;
+  padding: 12px;
+  border: none;
+  border-radius: 9px;
+  background: #19845f;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-tarjeta button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.login-mensaje {
+  padding: 12px;
+  border-radius: 8px;
+  background: #fff3e8;
+  color: #8b4513;
+  font-size: 14px;
+}
+
+.login-pie {
+  margin: 24px 0 0;
+  text-align: center;
+  color: #7b8b92;
+  font-size: 12px;
+}
+
+@media (max-width: 480px) {
+  .login-tarjeta {
+    padding: 26px 20px;
+  }
+}
+
+.login-boton-secundario {
+  background: #eaf2f5 !important;
+  color: #34515e !important;
+}
+
+.login-boton-secundario:hover {
+  background: #dce9ed !important;
+}

@@ -1,0 +1,6 @@
+{
+    "require": {
+        "spomky-labs/otphp": "*",
+        "endroid/qr-code": "^6.0"
+    }
+}
